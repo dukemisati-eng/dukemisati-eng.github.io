@@ -105,6 +105,16 @@
           <p>Automated recurring reporting and scorecards using Power Automate and n8n, cutting manual
             compilation time and getting insight to stakeholders faster.</p>
         </div>
+        <div class="card">
+          <h3>Organisation Administration</h3>
+          <p>Owning a platform's setup end-to-end — accounts, roles, rules, and access — and pushing its
+            feature roadmap forward by raising real operational gaps directly to the development team.</p>
+        </div>
+        <div class="card">
+          <h3>Reporting &amp; Presentations</h3>
+          <p>Building clear Excel reports and HTML-based presentations to walk teams and leadership through
+            dashboard findings in a way that lands, not just a wall of numbers.</p>
+        </div>
       </div>
     </div>
   </section>
@@ -117,7 +127,7 @@
         <div class="stat">
           <span class="sunburst" aria-hidden="true">✺</span>
           <div>
-            <h3>9 Dashboards &amp; Platforms Built</h3>
+            <h3>8 Dashboards &amp; Platforms Built</h3>
             <p>Across telecom revenue analytics, Excel reporting, and a multi-region retail operations platform.</p>
           </div>
         </div>
@@ -132,7 +142,7 @@
           <span class="sunburst" aria-hidden="true">✺</span>
           <div>
             <h3>Multi-Region Platform Rollout</h3>
-            <p>Onboarded shops and staff across 5+ regions as Organisation Admin for Voice Loop, from pilot to production.</p>
+            <p>Onboarded shops and staff across 5+ regions as Organisation Admin for Voice Loop, from pilot to production — plus pitched new features, routed fixes to the developer, and designed the setup for easy handover to the next admin.</p>
           </div>
         </div>
         <div class="stat">
@@ -193,7 +203,7 @@
             <p class="shot-note">Screenshot shown with fully synthetic sample data — no real company figures.</p>
             <div class="project-columns">
               <div class="project-narrative">
-                <p><strong>The problem:</strong> Leadership needed one place to see how each sales channel (Direct, Indirect, Retail) was tracking against target — from the site level all the way up to the individual agent — but the data lived across separate daily and weekly report templates, making it slow to spot underperformance.</p>
+                <p><strong>The problem:</strong> Leadership needed one place to see how each sales channel — Direct (shops), Indirect (the field sales team), and Retail — was tracking against target, from the site level all the way up to the individual agent. The data lived across separate daily and weekly report templates, and even across different databases, tables, and views, making it slow to spot underperformance.</p>
                 <p><strong>What I did:</strong> Consolidated the source data with SQL and Excel and built an interactive HTML dashboard app tracking day-on-day activations, MTD performance by territory, and onboarding progress in a single view. Access is password-protected and role-based, so each user only sees the reports within their own scope.</p>
               </div>
               <div class="achievements">
@@ -224,16 +234,17 @@
             <p class="shot-note">Screenshot shown with fully synthetic sample data — no real company figures.</p>
             <div class="project-columns">
               <div class="project-narrative">
-                <p><strong>The problem:</strong> When a site's revenue dropped, it wasn't always clear whether the cause was technical (poor network/site engagement) or commercial (pricing, yield). Diagnosing this manually, site by site, was slow.</p>
-                <p><strong>What I did:</strong> Built a dashboard correlating site/cell-tech engagement — measured against site activity availability — with revenue change, auto-classifying each site's likely driver and surfacing a prioritized watch-list of sites to act on. Also profiled using area maps and Pareto charts to quickly point out whether a site's effect was commercial or technical.</p>
+                <p><strong>The problem:</strong> When a site's revenue dropped, it wasn't always clear whether the cause was technical (poor network/site engagement) or commercial (pricing, yield). At the time, the business had no dedicated network-monitoring system, so diagnosing this manually, site by site, was slow — and network issues could sit unaddressed simply because no one had visibility into them.</p>
+                <p><strong>What I did:</strong> Built a dashboard correlating site/cell-tech engagement — broken down by technology layer (2G/3G/4G) on a daily basis — with revenue change, auto-classifying each site's likely driver and surfacing a prioritized watch-list of sites to act on. I worked directly with the Network team through this, who came to trust the data enough to act on it directly, including sites they'd otherwise have been slower to prioritize. Also profiled using area maps and Pareto charts to quickly point out whether a site's effect was commercial or technical.</p>
               </div>
               <div class="achievements">
                 <h4 class="serif-italic">Key Achievements</h4>
                 <ul>
-                  <li>Correlated site engagement with revenue change to auto-diagnose drivers</li>
-                  <li>Profiled commercial vs. technical effect using area maps &amp; Pareto charts</li>
-                  <li>Surfaced a prioritized site watch-list</li>
-                  <li>Cut diagnosis time from a manual deep-dive to an instant flag</li>
+                  <li>Correlated site engagement (by 2G/3G/4G layer, daily) with revenue change</li>
+                  <li>Gave the Network team trusted, actionable visibility before a dedicated monitoring system existed</li>
+                  <li>Prompted faster network action on previously deprioritized sites</li>
+                  <li>Linked revenue performance directly to network health, keeping both teams accountable</li>
+                  <li>Contributed to sustained revenue growth as network issues were resolved faster</li>
                 </ul>
               </div>
             </div>
@@ -295,7 +306,8 @@
                   <li>Flagged sales activations outside a channel's mapped territory</li>
                   <li>Measured breach distance (same zone vs. different region)</li>
                   <li>Reconciled discrepancies via a territory matrix</li>
-                  <li>Gave managers a direct way to correct mapping breaches</li>
+                  <li>Surfaced areas with high concentrations of activations that lapsed within a month, pointing to non-genuine sign-ups</li>
+                  <li>Prompted a review of field documentation practices, helping realign teams and contributing to genuine subscriber and revenue growth</li>
                 </ul>
               </div>
             </div>
@@ -318,15 +330,15 @@
             <div class="project-columns">
               <div class="project-narrative">
                 <p><strong>The problem:</strong> Top-up recharge activity varies heavily by hour, day, and channel, but without a clear view of when and where it concentrates, it's hard to time promotions or spot a channel quietly losing activity.</p>
-                <p><strong>What I did:</strong> Built a set of Power BI heat maps and an hourly trend view across recharge channels, comparing activity patterns month-to-date to surface peak and low hours at a glance.</p>
+                <p><strong>What I did:</strong> Built a set of Power BI heat maps and an hourly trend view across recharge channels, comparing activity patterns month-to-date to surface peak and low hours at a glance. From that pattern, I built automated alert emails that fire when activity on a channel drops to zero — an early warning for system outages or issues with core network partners, rather than finding out hours later.</p>
               </div>
               <div class="achievements">
                 <h4 class="serif-italic">Key Achievements</h4>
                 <ul>
                   <li>Built Power BI heat maps across recharge channels</li>
                   <li>Surfaced peak/low activity hours at a glance</li>
-                  <li>Informed timing of recovery and promotional actions</li>
-                  <li>Replaced gut-feel timing decisions with data</li>
+                  <li>Automated zero-activity alert emails as an early warning for outages or partner issues</li>
+                  <li>Quantified month-end downtime's contribution to revenue loss</li>
                 </ul>
               </div>
             </div>
@@ -337,35 +349,6 @@
           <summary>
             <div class="project-summary">
               <span class="project-num serif-italic">Project 06</span>
-              <h3>Consumer Business Unit Performance Dashboard</h3>
-              <p class="project-blurb">A rolling Excel dashboard tracking consumer business performance with zonal and site-level drill-down, built up month-on-month over two years.</p>
-              <span class="tag-row"><span class="tag">Excel</span><span class="tag">Power Query</span><span class="tag">Dashboard Development</span></span>
-            </div>
-            <span class="expand-icon" aria-hidden="true">+</span>
-          </summary>
-          <div class="project-body">
-            <div class="project-columns">
-              <div class="project-narrative">
-                <p><strong>The problem:</strong> Monthly performance data was being produced fresh each month with no easy way to compare trends across months or drill from a national view down to a zone or site.</p>
-                <p><strong>What I did:</strong> Built an Excel workbook with a central calculated dashboard sitting on top of monthly performance sheets, letting any month's figures be drilled into by zone and site using formulas and structured calculations, extended consistently as each new month's data came in.</p>
-              </div>
-              <div class="achievements">
-                <h4 class="serif-italic">Key Achievements</h4>
-                <ul>
-                  <li>Built a rolling Excel dashboard across 2+ years of monthly data</li>
-                  <li>Enabled drill-down from national to zone/site level</li>
-                  <li>Automated monthly extension via structured calculations</li>
-                  <li>Gave leadership one file for current + historical trend</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </details>
-
-        <details class="project-card">
-          <summary>
-            <div class="project-summary">
-              <span class="project-num serif-italic">Project 07</span>
               <h3>Voice Loop — Retail Operations Platform (Organisation Admin)</h3>
               <p class="project-blurb">Took a retail field-operations app from initial setup to a fully functioning, multi-region production platform, as its organisation admin and a driver of its feature roadmap.</p>
               <span class="tag-row"><span class="tag">Org Admin</span><span class="tag">Product Specification</span><span class="tag">Platform Rollout</span><span class="tag">CSV Bulk Import</span></span>
@@ -376,15 +359,16 @@
             <div class="project-columns">
               <div class="project-narrative">
                 <p><strong>The problem:</strong> When Voice Loop was introduced, the organisation needed someone to build out its structure from nothing — regions, shops, staff accounts, rules — and then keep shaping its feature set as real shop-floor operations surfaced gaps the original build didn't cover.</p>
-                <p><strong>What I did:</strong> As Organisation Admin — the only role able to create accounts and change settings — I set up the organisation's regions and shops with exact geocoordinates for geofenced check-in, bulk-onboarded staff across multiple regions via CSV import, and configured check-in scoring rules and the shop audit checklist. Beyond setup, I ran a structured post-rollout feedback exercise with shop teams and worked directly with the platform's developer to specify new functionality: a daily photo-upload workflow for cashier and strongroom reconciliation sheets with submission tracking and restricted, role-based access; separate audit templates per role; multi-service support on a single customer ticket; and a product catalogue with automatic, role-locked pricing linked to each KPI.</p>
+                <p><strong>What I did:</strong> As Organisation Admin — the only role able to create accounts and change settings — I set up the organisation's regions and shops with exact geocoordinates for geofenced check-in, bulk-onboarded staff across multiple regions via CSV import, and configured check-in scoring rules and the shop audit checklist. Beyond setup, I pushed the platform's roadmap forward with my own ideas — including a staff scheduling feature — raised issues and edge cases directly to the developer to fix, and structured the admin setup so the next admin could add new metrics (products, leave days, shifts) without needing anything rebuilt. I also ran a structured post-rollout feedback exercise with shop teams and worked with the developer to specify further functionality: a daily photo-upload workflow for cashier and strongroom reconciliation sheets with submission tracking and restricted, role-based access; separate audit templates per role; multi-service support on a single customer ticket; and a product catalogue with automatic, role-locked pricing linked to each KPI. Early on, the apps I built were hosted on our own computers — once leadership saw how much data we were sitting on and how little of it was being turned into insight, the company provided a dedicated visualization server, and we leaned into simple, trend-based views a salesperson could act on in seconds rather than dense reports.</p>
               </div>
               <div class="achievements">
                 <h4 class="serif-italic">Key Achievements</h4>
                 <ul>
                   <li>Set up regions, shops &amp; geofenced check-in from zero</li>
                   <li>Bulk-onboarded staff across 5+ regions via CSV import</li>
-                  <li>Specified new features directly with the developer</li>
-                  <li>Took the platform from unconfigured pilot to live multi-region production</li>
+                  <li>Pitched new features (e.g. staff scheduling) and routed fixes to the developer</li>
+                  <li>Structured the admin setup for easy handover — new metrics added without rebuilding</li>
+                  <li>Helped secure a dedicated visualization server by proving the value of simple, trend-based reporting</li>
                 </ul>
               </div>
             </div>
@@ -394,7 +378,7 @@
         <details class="project-card">
           <summary>
             <div class="project-summary">
-              <span class="project-num serif-italic">Project 08</span>
+              <span class="project-num serif-italic">Project 07</span>
               <h3>Referral Workflow Automation (Power Automate)</h3>
               <p class="project-blurb">An end-to-end Microsoft 365 workflow automating referral intake, duplicate checks, expiry, and conversion tracking for a field sales program.</p>
               <span class="tag-row"><span class="tag">Power Automate</span><span class="tag">SharePoint Lists</span><span class="tag">Microsoft Forms</span><span class="tag">Microsoft Teams</span></span>
@@ -423,7 +407,7 @@
         <details class="project-card">
           <summary>
             <div class="project-summary">
-              <span class="project-num serif-italic">Project 09</span>
+              <span class="project-num serif-italic">Project 08</span>
               <h3>Bundle Revenue Performance Dashboard (4-EVA)</h3>
               <p class="project-blurb">A revenue-decomposition dashboard tracking a flagship bundle family against the rest of the portfolio, with drill-down, concentration, and anomaly detection.</p>
               <span class="tag-row"><span class="tag">SQL</span><span class="tag">HTML/JS Dashboard</span><span class="tag">Statistical Analysis</span></span>
