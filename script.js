@@ -1,5 +1,3 @@
-document.getElementById('year').textContent = new Date().getFullYear();
-
 const menuBtn = document.getElementById('menuBtn');
 const nav = document.getElementById('nav');
 
