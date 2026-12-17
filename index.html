@@ -32,7 +32,7 @@
 <main>
 
   <!-- HERO -->
-  <section class="hero" id="hero">
+  <section class="hero slide" id="hero">
     <span class="sunburst corner-tl" aria-hidden="true">✺</span>
     <div class="wrap hero-inner">
       <div class="badge-row">
@@ -51,7 +51,7 @@
   </section>
 
   <!-- ABOUT -->
-  <section class="section section-light" id="about">
+  <section class="section section-light slide" id="about">
     <div class="wrap">
       <h2 class="section-title">About <span class="serif-italic">Me</span></h2>
       <div class="about-grid">
@@ -81,48 +81,64 @@
     </div>
   </section>
 
-  <!-- WHAT I OFFER -->
-  <section class="section section-dark" id="what-i-do">
+  <!-- WHAT I OFFER — INTRO -->
+  <section class="slide slide-dark offer-intro" id="what-i-do">
     <div class="wrap">
       <span class="eyebrow-tag">Services</span>
-      <h2 class="section-title">What <span class="serif-italic">I Offer</span></h2>
-      <div class="cards">
-        <div class="card">
-          <h3>Revenue &amp; Performance Reporting</h3>
-          <p>Subscriber and revenue tracking, ARPU and yield analysis, and MoM/DoD trend reporting — turning
-            raw operational data into executive-ready insight.</p>
-        </div>
-        <div class="card">
-          <h3>Dashboard Development</h3>
-          <p>Interactive dashboards in Power BI, Tableau, Metabase, and custom web-based builds that let
-            stakeholders monitor KPIs and drill down from national to site level.</p>
-        </div>
-        <div class="card">
-          <h3>Data Analysis &amp; Diagnostics</h3>
-          <p>Root-cause analysis on performance gaps — separating commercial drivers from technical ones,
-            and flagging where a process or a territory is breaking down.</p>
-        </div>
-        <div class="card">
-          <h3>Workflow Automation</h3>
-          <p>Automated recurring reporting and scorecards using Power Automate and n8n, cutting manual
-            compilation time and getting insight to stakeholders faster.</p>
-        </div>
-        <div class="card">
-          <h3>Organisation Administration</h3>
-          <p>Owning a platform's setup end-to-end — accounts, roles, rules, and access — and pushing its
-            feature roadmap forward by raising real operational gaps directly to the development team.</p>
-        </div>
-        <div class="card">
-          <h3>Reporting &amp; Presentations</h3>
-          <p>Building clear Excel reports and HTML-based presentations to walk teams and leadership through
-            dashboard findings in a way that lands, not just a wall of numbers.</p>
-        </div>
+      <h2 class="section-title display">What <span class="serif-italic">I Offer</span></h2>
+      <div class="offer-pills">
+        <a href="#what-i-do-detail" class="offer-pill">Revenue &amp; Performance Reporting <span class="pill-arrow">&#8594;</span></a>
+        <a href="#what-i-do-detail" class="offer-pill">Dashboard Development <span class="pill-arrow">&#8594;</span></a>
+        <a href="#what-i-do-detail" class="offer-pill">Data Analysis &amp; Diagnostics <span class="pill-arrow">&#8594;</span></a>
+        <a href="#what-i-do-detail" class="offer-pill">Workflow Automation <span class="pill-arrow">&#8594;</span></a>
+        <a href="#what-i-do-detail" class="offer-pill">Organisation Administration <span class="pill-arrow">&#8594;</span></a>
+        <a href="#what-i-do-detail" class="offer-pill">Reporting &amp; Presentations <span class="pill-arrow">&#8594;</span></a>
       </div>
     </div>
   </section>
 
+  <!-- WHAT I OFFER — DETAIL -->
+  <section class="slide offer-detail" id="what-i-do-detail">
+    <div class="wrap">
+      <span class="eyebrow-tag eyebrow-tag-light">Services</span>
+      <div class="cards cards-offer">
+        <div class="card card-offer">
+          <div class="card-pill">Revenue &amp; Performance Reporting <span class="pill-arrow-sm">&#8595;</span></div>
+          <p>Subscriber and revenue tracking, ARPU and yield analysis, and MoM/DoD trend reporting — turning
+            raw operational data into executive-ready insight.</p>
+        </div>
+        <div class="card card-offer">
+          <div class="card-pill">Dashboard Development <span class="pill-arrow-sm">&#8595;</span></div>
+          <p>Interactive dashboards in Power BI, Tableau, Metabase, and custom web-based builds that let
+            stakeholders monitor KPIs and drill down from national to site level.</p>
+        </div>
+        <div class="card card-offer">
+          <div class="card-pill">Data Analysis &amp; Diagnostics <span class="pill-arrow-sm">&#8595;</span></div>
+          <p>Root-cause analysis on performance gaps — separating commercial drivers from technical ones,
+            and flagging where a process or a territory is breaking down.</p>
+        </div>
+        <div class="card card-offer">
+          <div class="card-pill">Workflow Automation <span class="pill-arrow-sm">&#8595;</span></div>
+          <p>Automated recurring reporting and scorecards using Power Automate and n8n, cutting manual
+            compilation time and getting insight to stakeholders faster.</p>
+        </div>
+        <div class="card card-offer">
+          <div class="card-pill">Organisation Administration <span class="pill-arrow-sm">&#8595;</span></div>
+          <p>Owning a platform's setup end-to-end — accounts, roles, rules, and access — and pushing its
+            feature roadmap forward by raising real operational gaps directly to the development team.</p>
+        </div>
+        <div class="card card-offer">
+          <div class="card-pill">Reporting &amp; Presentations <span class="pill-arrow-sm">&#8595;</span></div>
+          <p>Building clear Excel reports and HTML-based presentations to walk teams and leadership through
+            dashboard findings in a way that lands, not just a wall of numbers.</p>
+        </div>
+      </div>
+      <span class="sig-mark serif-italic">Duke<span class="sig-dot">.</span></span>
+    </div>
+  </section>
+
   <!-- HIGHLIGHTS -->
-  <section class="section section-light" id="highlights">
+  <section class="section section-light slide" id="highlights">
     <div class="wrap">
       <h2 class="section-title">High<span class="serif-italic">lights</span></h2>
       <div class="stats">
@@ -159,7 +175,7 @@
   </section>
 
   <!-- PULL QUOTE -->
-  <section class="pullquote">
+  <section class="pullquote slide">
     <div class="wrap">
       <p class="quote-text serif-italic">"The best analytical work isn't the most complicated —<br>it's the work that makes a hard question easier to answer."</p>
       <a href="#contact" class="btn btn-primary">Let's work together</a>
@@ -460,7 +476,7 @@
   </section>
 
   <!-- CONTACT -->
-  <section class="section section-dark" id="contact">
+  <section class="section section-dark slide" id="contact">
     <span class="sunburst corner-br" aria-hidden="true">✺</span>
     <div class="wrap">
       <p class="quote-text serif-italic contact-quote">I'd love to help turn your data into something useful.</p>

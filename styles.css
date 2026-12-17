@@ -51,6 +51,9 @@ a{color:inherit;}
   text-transform:uppercase; letter-spacing:.08em; margin-bottom:14px;
 }
 
+/* SLIDES */
+.slide{min-height:100vh; display:flex; flex-direction:column; justify-content:center;}
+
 /* HEADER */
 .site-header{
   position:sticky; top:0; z-index:100;
@@ -115,7 +118,7 @@ a{color:inherit;}
 .about-highlight{color:var(--text-dark);}
 .about-highlight strong{color:var(--forest);}
 
-/* CARDS (What I Offer) */
+/* CARDS (legacy, unused by offer slides but kept for safety) */
 .cards{display:grid; grid-template-columns:repeat(auto-fit, minmax(240px,1fr)); gap:20px; margin-top:36px;}
 .card{
   background:rgba(255,255,255,.04); border:1px solid rgba(255,255,255,.1);
@@ -123,6 +126,42 @@ a{color:inherit;}
 }
 .card h3{color:#fff; font-size:1.1rem;}
 .card p{color:var(--text-on-dark-muted); margin:0; font-size:.95rem;}
+
+/* WHAT I OFFER — INTRO SLIDE */
+.offer-intro{background:linear-gradient(160deg, var(--forest-darkest), var(--forest-dark)); color:var(--text-on-dark);}
+.slide-dark .section-title{color:#fff;}
+.offer-pills{display:flex; flex-direction:column; gap:14px; margin-top:34px; max-width:560px;}
+.offer-pill{
+  display:flex; align-items:center; justify-content:space-between; gap:16px;
+  background:var(--sage); color:#fff; padding:17px 26px; border-radius:999px;
+  font-weight:600; font-size:1.02rem; text-decoration:none;
+  transition:background .15s, transform .15s;
+}
+.offer-pill:hover{background:var(--sage-light); transform:translateX(4px);}
+.pill-arrow{
+  flex:0 0 auto; width:28px; height:28px; border:1.5px solid rgba(255,255,255,.6);
+  border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:.95rem;
+}
+
+/* WHAT I OFFER — DETAIL SLIDE */
+.offer-detail{background:linear-gradient(135deg, var(--forest-dark), var(--sage)); color:var(--text-on-dark); padding:84px 0;}
+.eyebrow-tag-light{background:rgba(255,255,255,.12);}
+.cards-offer{grid-template-columns:repeat(3, 1fr); margin-top:30px;}
+.card-offer{background:transparent; border:none; padding:0;}
+.card-pill{
+  display:flex; align-items:center; justify-content:space-between; gap:10px;
+  background:var(--cream); color:var(--forest-dark); padding:13px 20px; border-radius:999px;
+  font-weight:700; font-size:.98rem; margin-bottom:14px;
+}
+.pill-arrow-sm{
+  flex:0 0 auto; width:22px; height:22px; border:1.5px solid var(--forest-dark);
+  border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:.8rem;
+}
+.card-offer p{color:var(--text-on-dark); font-size:.92rem;}
+.sig-mark{
+  display:block; text-align:right; margin-top:40px; font-size:1.2rem; color:var(--cream);
+}
+.sig-dot{color:var(--forest-dark);}
 
 /* HIGHLIGHTS / STATS */
 .stats{display:grid; grid-template-columns:repeat(auto-fit, minmax(280px,1fr)); gap:28px; margin-top:36px;}
@@ -221,4 +260,5 @@ a{color:inherit;}
   .project-columns{grid-template-columns:1fr;}
   .corner-tl, .corner-br{font-size:1.8rem;}
   .pill-badge{margin-bottom:8px;}
+  .cards-offer{grid-template-columns:1fr;}
 }
