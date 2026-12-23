@@ -203,6 +203,8 @@ a{color:inherit;}
 .pullquote{
   background:var(--forest); color:#fff; text-align:center; padding:70px 0;
 }
+.pullquote.split-slide{text-align:left;}
+.pullquote.split-slide .quote-text{margin:0 0 28px;}
 .quote-text{font-size:clamp(1.3rem, 2.6vw, 1.9rem); max-width:760px; margin:0 auto 28px; color:#fff;}
 .contact-quote{margin-bottom:40px; text-align:left; max-width:640px; color:var(--sage-light);}
 
